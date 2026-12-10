@@ -133,4 +133,47 @@ svg * {
 	--nav-item-background-selected: #223249;
 	--nav-indentation-guide-color: #54546d;
 	--search-result-background: #2d4f67; /* waveBlue2 */
+
+	/* Headings use the function color, including the # marks. */
+	--heading-formatting: #7e9cd8; /* crystalBlue */
+	--h1-color: #7e9cd8;
+	--h2-color: #7e9cd8;
+	--h3-color: #7e9cd8;
+	--h4-color: #7e9cd8;
+	--h5-color: #7e9cd8;
+	--h6-color: #7e9cd8;
+	--code-background: #2a2a37; /* sumiInk4 */
+	--code-normal: #dcd7ba; /* fujiWhite */
+	--code-comment: #727169; /* fujiGray */
+	--code-keyword: #957fb8; /* oniViolet */
+	--code-function: #7e9cd8; /* crystalBlue */
+	--code-string: #98bb6c; /* springGreen */
+	--code-operator: #c0a36e; /* boatYellow2 */
+	--code-punctuation: #9cabca; /* springViolet2 */
+	--code-tag: #ffa066; /* surimiOrange */
+	--code-value: #d27e99; /* sakuraPink */
+	--code-property: #e6c384; /* carpYellow */
+	--code-important: #c0a36e; /* boatYellow2, regex */
+	--link-color: #7fb4ca; /* springBlue */
+	--link-color-hover: #7fb4ca;
+	--link-external-color: #7fb4ca;
+	--link-external-color-hover: #7fb4ca;
+	--link-unresolved-color: #7fb4ca;
+	--link-decoration: underline;
+	--link-external-decoration: underline;
+	--blockquote-color: #b8b4d0; /* oniViolet2 */
+	--blockquote-border-color: #b8b4d0;
+	--tag-color: #957fb8; /* oniViolet */
+	--tag-color-hover: #957fb8;
+	--tag-background: #223249; /* waveBlue1 */
+	--tag-background-hover: #2d4f67; /* waveBlue2 */
+	--tag-border-color: #223249;
+	--tag-border-color-hover: #2d4f67;
+	--text-highlight-bg: #49443c; /* winterYellow */
+}
+
+/* Inline code is the string color. Obsidian has no variable for it. */
+.theme-dark .cm-inline-code,
+.theme-dark .markdown-rendered :not(pre) > code {
+	color: #98bb6c; /* springGreen */
 }
