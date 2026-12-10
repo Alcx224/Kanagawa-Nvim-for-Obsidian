@@ -134,15 +134,21 @@ svg * {
 	--nav-indentation-guide-color: #54546d;
 	--search-result-background: #2d4f67; /* waveBlue2 */
 
-	/* Vivid syntax colors sit on the larger headings. The # marks stay the function color. */
-	--heading-formatting: #7e9cd8; /* crystalBlue, function */
-	--h1-color: #d27e99; /* sakuraPink, number */
-	--h2-color: #ffa066; /* surimiOrange, constant */
-	--h3-color: #e6c384; /* carpYellow, identifier */
-	--h4-color: #98bb6c; /* springGreen, string */
-	--h5-color: #957fb8; /* oniViolet, keyword */
-	--h6-color: #7e9cd8; /* crystalBlue, function */
-	--code-background: #2a2a37; /* sumiInk4 */
+	/* Headings are carpYellow, including the # marks. */
+	--heading-formatting: #e6c384; /* carpYellow */
+	--h1-color: #e6c384;
+	--h2-color: #e6c384;
+	--h3-color: #e6c384;
+	--h4-color: #e6c384;
+	--h5-color: #e6c384;
+	--h6-color: #e6c384;
+	--h1-weight: 700;
+	--h2-weight: 700;
+	--h3-weight: 700;
+	--h4-weight: 700;
+	--h5-weight: 700;
+	--h6-weight: 700;
+	--code-background: #1a1a2280; /* sumiInk2 at 50% */
 	--code-normal: #dcd7ba; /* fujiWhite */
 	--code-comment: #727169; /* fujiGray */
 	--code-keyword: #957fb8; /* oniViolet */
@@ -150,32 +156,50 @@ svg * {
 	--code-string: #98bb6c; /* springGreen */
 	--code-operator: #c0a36e; /* boatYellow2 */
 	--code-punctuation: #9cabca; /* springViolet2 */
-	--code-tag: #ffa066; /* surimiOrange */
+	--code-tag: #7e9cd8; /* crystalBlue */
 	--code-value: #d27e99; /* sakuraPink */
 	--code-property: #e6c384; /* carpYellow */
 	--code-important: #c0a36e; /* boatYellow2, regex */
-	--link-color: #7fb4ca; /* springBlue */
-	--link-color-hover: #7fb4ca;
-	--link-external-color: #7fb4ca;
-	--link-external-color-hover: #7fb4ca;
-	--link-unresolved-color: #7fb4ca;
+	--link-color: #7e9cd8; /* crystalBlue */
+	--link-color-hover: #7e9cd8;
+	--link-external-color: #7e9cd8;
+	--link-external-color-hover: #7e9cd8;
+	--link-unresolved-color: #7e9cd8;
 	--link-decoration: underline;
 	--link-external-decoration: underline;
-	--blockquote-color: #b8b4d0; /* oniViolet2 */
-	--blockquote-border-color: #b8b4d0;
+	--blockquote-color: #c8c093; /* oldWhite */
+	--blockquote-border-color: #c8c093;
 	--tag-color: #957fb8; /* oniViolet */
 	--tag-color-hover: #957fb8;
 	--tag-background: #223249; /* waveBlue1 */
 	--tag-background-hover: #2d4f67; /* waveBlue2 */
 	--tag-border-color: #223249;
 	--tag-border-color-hover: #2d4f67;
-	--text-highlight-bg: #49443c; /* winterYellow */
+	--text-highlight-bg: #e6c38438; /* carpYellow at 22% */
 }
 
-/* Inline code is the string color. Obsidian has no variable for it. */
-.theme-dark .cm-inline-code,
-.theme-dark .markdown-rendered :not(pre) > code {
-	color: #98bb6c; /* springGreen */
+/* Inline code is oldWhite. Obsidian has no variable for it. */
+.theme-dark:not(.kanagawa-dragon) .cm-inline-code,
+.theme-dark:not(.kanagawa-dragon) .markdown-rendered :not(pre) > code {
+	color: #c8c093; /* oldWhite */
+}
+
+/* Bold, italic, and list markers match Inkdrop on Wave only. */
+.theme-dark:not(.kanagawa-dragon) {
+	--bold-color: #ff5d62; /* peachRed */
+	--italic-color: #98bb6c; /* springGreen */
+	--list-marker-color: #7fb4ca; /* springBlue */
+	--list-marker-color-hover: #7fb4ca;
+	--list-marker-color-collapsed: #7fb4ca;
+}
+
+/* Bold, italic, and list markers match Inkdrop on Wave only. */
+.theme-dark:not(.kanagawa-dragon) {
+	--bold-color: #ff5d62; /* peachRed */
+	--italic-color: #98bb6c; /* springGreen */
+	--list-marker-color: #7fb4ca; /* springBlue */
+	--list-marker-color-hover: #7fb4ca;
+	--list-marker-color-collapsed: #7fb4ca;
 }
 
 /* Lotus. */
@@ -414,14 +438,20 @@ settings:
 	--nav-indentation-guide-color: #625e5a;
 	--search-result-background: #2d4f67; /* waveBlue2 */
 
-	/* Vivid syntax colors sit on the larger headings. The # marks stay the function color. */
-	--heading-formatting: #8ba4b0; /* dragonBlue2, function */
-	--h1-color: #a292a3; /* dragonPink, number */
-	--h2-color: #b6927b; /* dragonOrange, constant */
-	--h3-color: #c4b28a; /* dragonYellow, identifier */
-	--h4-color: #8a9a7b; /* dragonGreen2, string */
-	--h5-color: #8992a7; /* dragonViolet, keyword */
-	--h6-color: #8ba4b0; /* dragonBlue2, function */
+	/* Headings match Wave: carpYellow, including the # marks. */
+	--heading-formatting: #e6c384; /* carpYellow */
+	--h1-color: #e6c384;
+	--h2-color: #e6c384;
+	--h3-color: #e6c384;
+	--h4-color: #e6c384;
+	--h5-color: #e6c384;
+	--h6-color: #e6c384;
+	--h1-weight: 700;
+	--h2-weight: 700;
+	--h3-weight: 700;
+	--h4-weight: 700;
+	--h5-weight: 700;
+	--h6-weight: 700;
 	--code-background: #282727; /* dragonBlack4 */
 	--code-normal: #c5c9c5; /* dragonWhite */
 	--code-comment: #737c73; /* dragonAsh */
