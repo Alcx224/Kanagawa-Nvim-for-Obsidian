@@ -48,7 +48,7 @@ svg * {
 	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
 }
 
-/* Wave. Lotus on .theme-light comes later. */
+/* Wave. */
 
 .theme-dark {
 	/* Base ramp, dark to light. */
@@ -176,4 +176,133 @@ svg * {
 .theme-dark .cm-inline-code,
 .theme-dark .markdown-rendered :not(pre) > code {
 	color: #98bb6c; /* springGreen */
+}
+
+/* Lotus. Dragon comes later. */
+
+.theme-light {
+	/* Base ramp, light to dark. */
+	--color-base-00: #f2ecbc; /* lotusWhite3 */
+	--color-base-05: #e5ddb0; /* lotusWhite2 */
+	--color-base-10: #e7dba0; /* lotusWhite4 */
+	--color-base-20: #dcd5ac; /* lotusWhite1 */
+	--color-base-25: #e4d794; /* lotusWhite5 */
+	--color-base-30: #d5cea3; /* lotusWhite0 */
+	--color-base-35: #a09cac; /* lotusViolet1 */
+	--color-base-40: #8a8980; /* lotusGray3 */
+	--color-base-50: #8a8980; /* lotusGray3 */
+	--color-base-60: #766b90; /* lotusViolet2 */
+	--color-base-70: #716e61; /* lotusGray2 */
+	--color-base-100: #545464; /* lotusInk1 */
+
+	/* lotusBlue4 #4d699b */
+	--accent-h: 218.46;
+	--accent-s: 33.62%;
+	--accent-l: 45.49%;
+	--color-red: #e82424; /* lotusRed3 */
+	--color-orange: #cc6d00; /* lotusOrange */
+	--color-yellow: #de9800; /* lotusYellow3 */
+	--color-green: #6f894e; /* lotusGreen */
+	--color-cyan: #597b75; /* lotusAqua */
+	--color-blue: #4d699b; /* lotusBlue4 */
+	--color-purple: #624c83; /* lotusViolet4 */
+	--color-pink: #b35b79; /* lotusPink */
+	--color-red-rgb: 232, 36, 36;
+	--color-orange-rgb: 204, 109, 0;
+	--color-yellow-rgb: 222, 152, 0;
+	--color-green-rgb: 111, 137, 78;
+	--color-cyan-rgb: 89, 123, 117;
+	--color-blue-rgb: 77, 105, 155;
+	--color-purple-rgb: 98, 76, 131;
+	--color-pink-rgb: 179, 91, 121;
+
+	/* Editor is lotusWhite3. The frame around it is deeper paper. */
+	--background-primary: #f2ecbc;
+	--background-primary-alt: #e7dba0;
+	--background-secondary: #dcd5ac;
+	--background-secondary-alt: #d5cea3;
+	--background-modifier-border: #e7dba0;
+	--background-modifier-border-hover: #d5cea3;
+	--background-modifier-border-focus: #4d699b;
+	--background-modifier-hover: #e7dba0;
+	--background-modifier-active-hover: #e4d794;
+	--background-modifier-form-field: #d5cea3;
+	--text-normal: #545464;
+	--text-muted: #43436c; /* lotusInk2 */
+	--text-faint: #8a8980;
+	--text-on-accent: #f2ecbc;
+	--text-accent: #4d699b;
+	--text-error: var(--color-red);
+	--text-warning: var(--color-orange);
+	--text-success: var(--color-green);
+	--text-selection: #c9cbd1; /* lotusViolet3 */
+	--titlebar-background: #d5cea3;
+	--titlebar-background-focused: #d5cea3;
+	--titlebar-text-color: #43436c;
+	--titlebar-text-color-focused: #545464;
+	--titlebar-border-color: #e4d794;
+	--tab-container-background: #d5cea3;
+	--tab-background-active: #e7dba0;
+	--tab-text-color: #766b90;
+	--tab-text-color-focused: #766b90;
+	--tab-text-color-active: #43436c;
+	--tab-text-color-focused-active: #43436c;
+	--tab-text-color-focused-active-current: #545464;
+	--tab-divider-color: #e4d794;
+	--status-bar-background: #d5cea3;
+	--status-bar-text-color: #43436c;
+	--status-bar-border-color: #e4d794;
+	--ribbon-background: #d5cea3;
+	--ribbon-background-collapsed: #d5cea3;
+	--modal-background: #d5cea3;
+	--modal-border-color: #716e61;
+	--nav-item-color: #43436c;
+	--nav-item-color-active: #545464;
+	--nav-item-color-selected: #545464;
+	--nav-item-background-active: #c9cbd1;
+	--nav-item-background-selected: #c9cbd1;
+	--nav-indentation-guide-color: #a09cac;
+	--search-result-background: #b5cbd2; /* lotusBlue2 */
+
+	/* Headings use the function color, including the # marks. */
+	--heading-formatting: #4d699b; /* lotusBlue4 */
+	--h1-color: #4d699b;
+	--h2-color: #4d699b;
+	--h3-color: #4d699b;
+	--h4-color: #4d699b;
+	--h5-color: #4d699b;
+	--h6-color: #4d699b;
+	--code-background: #e7dba0; /* lotusWhite4 */
+	--code-normal: #545464; /* lotusInk1 */
+	--code-comment: #8a8980; /* lotusGray3 */
+	--code-keyword: #624c83; /* lotusViolet4 */
+	--code-function: #4d699b; /* lotusBlue4 */
+	--code-string: #6f894e; /* lotusGreen */
+	--code-operator: #836f4a; /* lotusYellow2 */
+	--code-punctuation: #4e8ca2; /* lotusTeal1 */
+	--code-tag: #cc6d00; /* lotusOrange */
+	--code-value: #b35b79; /* lotusPink */
+	--code-property: #77713f; /* lotusYellow */
+	--code-important: #836f4a; /* lotusYellow2, regex */
+	--link-color: #6693bf; /* lotusTeal2 */
+	--link-color-hover: #6693bf;
+	--link-external-color: #6693bf;
+	--link-external-color-hover: #6693bf;
+	--link-unresolved-color: #6693bf;
+	--link-decoration: underline;
+	--link-external-decoration: underline;
+	--blockquote-color: #5d57a3; /* lotusBlue5 */
+	--blockquote-border-color: #5d57a3;
+	--tag-color: #624c83; /* lotusViolet4 */
+	--tag-color-hover: #624c83;
+	--tag-background: #c9cbd1; /* lotusViolet3 */
+	--tag-background-hover: #9fb5c9; /* lotusBlue3 */
+	--tag-border-color: #c9cbd1;
+	--tag-border-color-hover: #9fb5c9;
+	--text-highlight-bg: #f9d791; /* lotusYellow4 */
+}
+
+.theme-light .cm-inline-code,
+.theme-light .markdown-rendered :not(pre) > code {
+	color: #6f894e; /* lotusGreen */
 }
