@@ -1,3 +1,18 @@
+/*
+ * Kanagawa Nvim
+ * Author: Alcx
+ * https://github.com/Alcx224/Kanagawa-Nvim-for-Obsidian
+ *
+ * An attempt to replicate kanagawa.nvim by rebelot.
+ * https://github.com/rebelot/kanagawa.nvim
+ *
+ * Shared layout stays on body. Colors go on .theme-dark and .theme-light.
+ * Use Obsidian CSS variables and low-specificity selectors.
+ * No !important, no :has(), and no remote assets.
+ */
+
+/* Chrome */
+
 body {
 	--radius-s: 0px;
 	--radius-m: 0px;
@@ -32,3 +47,5 @@ svg * {
 .menu-separator {
 	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
 }
+
+/* Palette: Wave on .theme-dark, Lotus on .theme-light. */
