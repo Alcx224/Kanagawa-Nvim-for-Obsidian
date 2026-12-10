@@ -134,14 +134,14 @@ svg * {
 	--nav-indentation-guide-color: #54546d;
 	--search-result-background: #2d4f67; /* waveBlue2 */
 
-	/* Headings use the function color, including the # marks. */
-	--heading-formatting: #7e9cd8; /* crystalBlue */
-	--h1-color: #7e9cd8;
-	--h2-color: #7e9cd8;
-	--h3-color: #7e9cd8;
-	--h4-color: #7e9cd8;
-	--h5-color: #7e9cd8;
-	--h6-color: #7e9cd8;
+	/* Heading text follows syntax roles. The # marks stay the function color. */
+	--heading-formatting: #7e9cd8; /* crystalBlue, function */
+	--h1-color: #7e9cd8; /* crystalBlue, function */
+	--h2-color: #957fb8; /* oniViolet, keyword */
+	--h3-color: #98bb6c; /* springGreen, string */
+	--h4-color: #e6c384; /* carpYellow, identifier */
+	--h5-color: #ffa066; /* surimiOrange, constant */
+	--h6-color: #d27e99; /* sakuraPink, number */
 	--code-background: #2a2a37; /* sumiInk4 */
 	--code-normal: #dcd7ba; /* fujiWhite */
 	--code-comment: #727169; /* fujiGray */
@@ -264,14 +264,14 @@ svg * {
 	--nav-indentation-guide-color: #a09cac;
 	--search-result-background: #b5cbd2; /* lotusBlue2 */
 
-	/* Headings use the function color, including the # marks. */
-	--heading-formatting: #4d699b; /* lotusBlue4 */
-	--h1-color: #4d699b;
-	--h2-color: #4d699b;
-	--h3-color: #4d699b;
-	--h4-color: #4d699b;
-	--h5-color: #4d699b;
-	--h6-color: #4d699b;
+	/* Heading text follows syntax roles. The # marks stay the function color. */
+	--heading-formatting: #4d699b; /* lotusBlue4, function */
+	--h1-color: #4d699b; /* lotusBlue4, function */
+	--h2-color: #624c83; /* lotusViolet4, keyword */
+	--h3-color: #6f894e; /* lotusGreen, string */
+	--h4-color: #77713f; /* lotusYellow, identifier */
+	--h5-color: #cc6d00; /* lotusOrange, constant */
+	--h6-color: #b35b79; /* lotusPink, number */
 	--code-background: #e7dba0; /* lotusWhite4 */
 	--code-normal: #545464; /* lotusInk1 */
 	--code-comment: #8a8980; /* lotusGray3 */
@@ -414,14 +414,14 @@ settings:
 	--nav-indentation-guide-color: #625e5a;
 	--search-result-background: #2d4f67; /* waveBlue2 */
 
-	/* Headings use the function color, including the # marks. */
-	--heading-formatting: #8ba4b0; /* dragonBlue2 */
-	--h1-color: #8ba4b0;
-	--h2-color: #8ba4b0;
-	--h3-color: #8ba4b0;
-	--h4-color: #8ba4b0;
-	--h5-color: #8ba4b0;
-	--h6-color: #8ba4b0;
+	/* Heading text follows syntax roles. The # marks stay the function color. */
+	--heading-formatting: #8ba4b0; /* dragonBlue2, function */
+	--h1-color: #8ba4b0; /* dragonBlue2, function */
+	--h2-color: #8992a7; /* dragonViolet, keyword */
+	--h3-color: #8a9a7b; /* dragonGreen2, string */
+	--h4-color: #c4b28a; /* dragonYellow, identifier */
+	--h5-color: #b6927b; /* dragonOrange, constant */
+	--h6-color: #a292a3; /* dragonPink, number */
 	--code-background: #282727; /* dragonBlack4 */
 	--code-normal: #c5c9c5; /* dragonWhite */
 	--code-comment: #737c73; /* dragonAsh */
