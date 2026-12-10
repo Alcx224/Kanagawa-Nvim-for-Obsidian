@@ -178,7 +178,7 @@ svg * {
 	color: #98bb6c; /* springGreen */
 }
 
-/* Lotus. Dragon comes later. */
+/* Lotus. */
 
 .theme-light {
 	/* Base ramp, light to dark. */
@@ -305,4 +305,154 @@ svg * {
 .theme-light .cm-inline-code,
 .theme-light .markdown-rendered :not(pre) > code {
 	color: #6f894e; /* lotusGreen */
+}
+
+/* @settings
+
+name: Kanagawa Nvim for Obsidian
+id: kanagawa-nvim-for-obsidian
+settings:
+    -
+        id: kanagawa-dark-variant
+        title: Dark variant
+        description: Wave is the default. Dragon is the darker variant from kanagawa.nvim.
+        type: class-select
+        allowEmpty: false
+        default: kanagawa-wave
+        options:
+            -
+                label: Wave
+                value: kanagawa-wave
+            -
+                label: Dragon
+                value: kanagawa-dragon
+*/
+
+/* Dragon. Without this class, dark mode stays Wave. */
+
+.theme-dark.kanagawa-dragon {
+	/* Base ramp, dark to light. */
+	--color-base-00: #0d0c0c; /* dragonBlack0 */
+	--color-base-05: #12120f; /* dragonBlack1 */
+	--color-base-10: #1d1c19; /* dragonBlack2 */
+	--color-base-20: #181616; /* dragonBlack3 */
+	--color-base-25: #282727; /* dragonBlack4 */
+	--color-base-30: #393836; /* dragonBlack5 */
+	--color-base-35: #625e5a; /* dragonBlack6 */
+	--color-base-40: #737c73; /* dragonAsh */
+	--color-base-50: #737c73; /* dragonAsh */
+	--color-base-60: #7a8382; /* dragonGray3 */
+	--color-base-70: #c8c093; /* oldWhite */
+	--color-base-100: #c5c9c5; /* dragonWhite */
+
+	/* dragonBlue2 #8ba4b0 */
+	--accent-h: 199.46;
+	--accent-s: 18.97%;
+	--accent-l: 61.76%;
+	--color-red: #e82424; /* samuraiRed */
+	--color-orange: #b6927b; /* dragonOrange */
+	--color-yellow: #c4b28a; /* dragonYellow */
+	--color-green: #8a9a7b; /* dragonGreen2 */
+	--color-cyan: #8ea4a2; /* dragonAqua */
+	--color-blue: #8ba4b0; /* dragonBlue2 */
+	--color-purple: #8992a7; /* dragonViolet */
+	--color-pink: #a292a3; /* dragonPink */
+	--color-red-rgb: 232, 36, 36;
+	--color-orange-rgb: 182, 146, 123;
+	--color-yellow-rgb: 196, 178, 138;
+	--color-green-rgb: 138, 154, 123;
+	--color-cyan-rgb: 142, 164, 162;
+	--color-blue-rgb: 139, 164, 176;
+	--color-purple-rgb: 137, 146, 167;
+	--color-pink-rgb: 162, 146, 163;
+
+	/* Editor is dragonBlack3. The frame around it is darker. */
+	--background-primary: #181616;
+	--background-primary-alt: #282727;
+	--background-secondary: #12120f;
+	--background-secondary-alt: #0d0c0c;
+	--background-modifier-border: #282727;
+	--background-modifier-border-hover: #393836;
+	--background-modifier-border-focus: #8ba4b0;
+	--background-modifier-hover: #282727;
+	--background-modifier-active-hover: #393836;
+	--background-modifier-form-field: #0d0c0c;
+	--text-normal: #c5c9c5;
+	--text-muted: #c8c093;
+	--text-faint: #737c73;
+	--text-on-accent: #0d0c0c;
+	--text-accent: #8ba4b0;
+	--text-error: var(--color-red);
+	--text-warning: var(--color-orange);
+	--text-success: var(--color-green);
+	--text-selection: #223249; /* waveBlue1 */
+	--titlebar-background: #0d0c0c;
+	--titlebar-background-focused: #0d0c0c;
+	--titlebar-text-color: #c8c093;
+	--titlebar-text-color-focused: #c5c9c5;
+	--titlebar-border-color: #282727;
+	--tab-container-background: #0d0c0c;
+	--tab-background-active: #282727;
+	--tab-text-color: #7a8382;
+	--tab-text-color-focused: #7a8382;
+	--tab-text-color-active: #c8c093;
+	--tab-text-color-focused-active: #c8c093;
+	--tab-text-color-focused-active-current: #c5c9c5;
+	--tab-divider-color: #282727;
+	--status-bar-background: #0d0c0c;
+	--status-bar-text-color: #c8c093;
+	--status-bar-border-color: #282727;
+	--ribbon-background: #0d0c0c;
+	--ribbon-background-collapsed: #0d0c0c;
+	--modal-background: #0d0c0c;
+	--modal-border-color: #625e5a;
+	--nav-item-color: #c8c093;
+	--nav-item-color-active: #c5c9c5;
+	--nav-item-color-selected: #c5c9c5;
+	--nav-item-background-active: #223249;
+	--nav-item-background-selected: #223249;
+	--nav-indentation-guide-color: #625e5a;
+	--search-result-background: #2d4f67; /* waveBlue2 */
+
+	/* Headings use the function color, including the # marks. */
+	--heading-formatting: #8ba4b0; /* dragonBlue2 */
+	--h1-color: #8ba4b0;
+	--h2-color: #8ba4b0;
+	--h3-color: #8ba4b0;
+	--h4-color: #8ba4b0;
+	--h5-color: #8ba4b0;
+	--h6-color: #8ba4b0;
+	--code-background: #282727; /* dragonBlack4 */
+	--code-normal: #c5c9c5; /* dragonWhite */
+	--code-comment: #737c73; /* dragonAsh */
+	--code-keyword: #8992a7; /* dragonViolet */
+	--code-function: #8ba4b0; /* dragonBlue2 */
+	--code-string: #8a9a7b; /* dragonGreen2 */
+	--code-operator: #c4746e; /* dragonRed */
+	--code-punctuation: #9e9b93; /* dragonGray2 */
+	--code-tag: #b6927b; /* dragonOrange */
+	--code-value: #a292a3; /* dragonPink */
+	--code-property: #c4b28a; /* dragonYellow */
+	--code-important: #c4746e; /* dragonRed, regex */
+	--link-color: #949fb5; /* dragonTeal */
+	--link-color-hover: #949fb5;
+	--link-external-color: #949fb5;
+	--link-external-color-hover: #949fb5;
+	--link-unresolved-color: #949fb5;
+	--link-decoration: underline;
+	--link-external-decoration: underline;
+	--blockquote-color: #a6a69c; /* dragonGray */
+	--blockquote-border-color: #a6a69c;
+	--tag-color: #8992a7; /* dragonViolet */
+	--tag-color-hover: #8992a7;
+	--tag-background: #223249; /* waveBlue1 */
+	--tag-background-hover: #2d4f67; /* waveBlue2 */
+	--tag-border-color: #223249;
+	--tag-border-color-hover: #2d4f67;
+	--text-highlight-bg: #49443c; /* winterYellow */
+}
+
+.theme-dark.kanagawa-dragon .cm-inline-code,
+.theme-dark.kanagawa-dragon .markdown-rendered :not(pre) > code {
+	color: #8a9a7b; /* dragonGreen2 */
 }
