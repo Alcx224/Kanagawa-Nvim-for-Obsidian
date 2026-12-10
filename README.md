@@ -1,6 +1,6 @@
-# Kanagawa Nvim for Obsidian
+# Kanagawa Nvim
 
-[Kanagawa Nvim for Obsidian](https://github.com/Alcx224/Kanagawa-Nvim-for-Obsidian) is my attempt to replicate [kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) in Obsidian.
+[Kanagawa Nvim](https://github.com/Alcx224/Kanagawa-Nvim-for-Obsidian) is my attempt to replicate [kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) in Obsidian.
 Shout-out to [rebelot](https://github.com/rebelot) for the original Neovim theme.
 Shout-out to [Takuya (craftzdog)](https://github.com/craftzdog) for the inspiration from his [Kanagawa theme for Inkdrop](https://github.com/inkdropapp/kanagawa-wave-syntax).
 
