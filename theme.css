@@ -156,7 +156,7 @@ svg * {
 	--code-string: #98bb6c; /* springGreen */
 	--code-operator: #c0a36e; /* boatYellow2 */
 	--code-punctuation: #9cabca; /* springViolet2 */
-	--code-tag: #7e9cd8; /* crystalBlue */
+	--code-tag: #ffa066; /* surimiOrange */
 	--code-value: #d27e99; /* sakuraPink */
 	--code-property: #e6c384; /* carpYellow */
 	--code-important: #c0a36e; /* boatYellow2, regex */
@@ -168,7 +168,7 @@ svg * {
 	--link-decoration: underline;
 	--link-external-decoration: underline;
 	--blockquote-color: #c8c093; /* oldWhite */
-	--blockquote-border-color: #c8c093;
+	--blockquote-border-color: #54546d; /* sumiInk6 */
 	--tag-color: #957fb8; /* oniViolet */
 	--tag-color-hover: #957fb8;
 	--tag-background: #223249; /* waveBlue1 */
@@ -184,22 +184,21 @@ svg * {
 	color: #c8c093; /* oldWhite */
 }
 
-/* Bold, italic, and list markers match Inkdrop on Wave only. */
+/* Wave-only prose. Dragon sets its own palette and must not inherit these. */
 .theme-dark:not(.kanagawa-dragon) {
 	--bold-color: #ff5d62; /* peachRed */
 	--italic-color: #98bb6c; /* springGreen */
 	--list-marker-color: #7fb4ca; /* springBlue */
 	--list-marker-color-hover: #7fb4ca;
 	--list-marker-color-collapsed: #7fb4ca;
-}
-
-/* Bold, italic, and list markers match Inkdrop on Wave only. */
-.theme-dark:not(.kanagawa-dragon) {
-	--bold-color: #ff5d62; /* peachRed */
-	--italic-color: #98bb6c; /* springGreen */
-	--list-marker-color: #7fb4ca; /* springBlue */
-	--list-marker-color-hover: #7fb4ca;
-	--list-marker-color-collapsed: #7fb4ca;
+	--blockquote-font-style: italic;
+	--hr-color: #ff5d62; /* peachRed */
+	--table-border-color: #2a2a37; /* sumiInk4 */
+	--table-border-width: 1px;
+	--table-background: #1a1a2266; /* sumiInk2 at 40% */
+	--table-header-background: #2a2a3799; /* sumiInk4 at 60% */
+	--table-header-color: #e6c384; /* carpYellow */
+	--table-row-alt-background: #1a1a2280; /* sumiInk2 at 50% */
 }
 
 /* Lotus. */
