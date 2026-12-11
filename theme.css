@@ -178,6 +178,12 @@ svg * {
 	--text-highlight-bg: #e6c38438; /* carpYellow at 22% */
 }
 
+/* Lotus inline code. Lower specificity, so this stays above Wave. */
+.theme-light .cm-inline-code,
+.theme-light .markdown-rendered :not(pre) > code {
+	color: #545464; /* lotusInk1 */
+}
+
 /* Inline code is oldWhite. Obsidian has no variable for it. */
 .theme-dark:not(.kanagawa-dragon) .cm-inline-code,
 .theme-dark:not(.kanagawa-dragon) .markdown-rendered :not(pre) > code {
@@ -342,11 +348,6 @@ svg * {
 	--table-header-background: #dcd5ac; /* lotusWhite1 */
 	--table-header-color: #de9800; /* lotusYellow3 */
 	--table-row-alt-background: #dcd5ac80; /* lotusWhite1 at 50% */
-}
-
-.theme-light .cm-inline-code,
-.theme-light .markdown-rendered :not(pre) > code {
-	color: #545464; /* lotusInk1 */
 }
 
 /* @settings
