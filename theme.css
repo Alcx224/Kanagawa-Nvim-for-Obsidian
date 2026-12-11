@@ -660,3 +660,154 @@ settings:
 .theme-light .token.deleted {
 	color: #d7474b; /* lotusRed2 */
 }
+
+/* Wave selectors. These have no Obsidian variable. */
+/* stylelint-disable no-descending-specificity -- .theme-light and .theme-dark never match the same element. */
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered :not(pre) > code {
+	background-color: #2a2a3780; /* sumiInk4 at 50% */
+	border-color: #54546d80; /* sumiInk6 at 50% */
+	border-style: solid;
+	border-width: 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian span.cm-inline-code {
+	color: #c8c093; /* oldWhite */
+	background-color: #2a2a3780; /* sumiInk4 at 50% */
+	border-color: #54546d80; /* sumiInk6 at 50% */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian .cm-inline-code:not(.cm-formatting) {
+	border-width: 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian .cm-inline-code.cm-formatting {
+	border-width: 1px 0 1px 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian span.cm-inline-code span.cm-inline-code:not(.cm-formatting, .cm-hmd-indented-code) {
+	background-color: #2a2a3780; /* sumiInk4 at 50% */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian .cm-inline-code:not(.cm-formatting) + .cm-formatting.cm-inline-code {
+	border-width: 1px 1px 1px 0;
+}
+
+/* stylelint-disable selector-class-pattern -- Obsidian HyperMD class names */
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered pre,
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-bg,
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-begin-bg,
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-end-bg {
+	border-color: #2a2a37; /* sumiInk4 */
+	border-style: solid;
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered pre {
+	border-width: 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-bg {
+	border-width: 0 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-begin-bg {
+	border-width: 1px 1px 0;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian div.HyperMD-codeblock-end-bg {
+	border-width: 0 1px 1px;
+}
+
+.theme-dark:not(.kanagawa-dragon) .HyperMD-list-line-2 .cm-formatting-list {
+	color: #ffa066; /* surimiOrange */
+}
+
+.theme-dark:not(.kanagawa-dragon) .HyperMD-list-line-3 .cm-formatting-list {
+	color: #98bb6c; /* springGreen */
+}
+
+.theme-dark:not(.kanagawa-dragon) .HyperMD-list-line-2 .list-bullet::after {
+	background-color: #ffa066; /* surimiOrange */
+	color: #ffa066;
+}
+
+.theme-dark:not(.kanagawa-dragon) .HyperMD-list-line-3 .list-bullet::after {
+	background-color: #98bb6c; /* springGreen */
+	color: #98bb6c;
+}
+
+/* stylelint-enable selector-class-pattern */
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li > ol > li::marker {
+	color: #ffa066; /* surimiOrange */
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li li > ol > li::marker {
+	color: #98bb6c; /* springGreen */
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li li li > ol > li::marker {
+	color: #7fb4ca; /* springBlue */
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li li > .list-bullet::after {
+	background-color: #ffa066; /* surimiOrange */
+	color: #ffa066;
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li li li > .list-bullet::after {
+	background-color: #98bb6c; /* springGreen */
+	color: #98bb6c;
+}
+
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered li li li li > .list-bullet::after {
+	background-color: #7fb4ca; /* springBlue */
+	color: #7fb4ca;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-comment,
+.theme-dark:not(.kanagawa-dragon) .token.comment {
+	font-style: italic;
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-builtin,
+.theme-dark:not(.kanagawa-dragon) .token.builtin {
+	color: #7fb4ca; /* springBlue */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-s-obsidian span.cm-highlight:not(.cm-formatting-highlight),
+.theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered mark {
+	color: #dcd7ba; /* fujiWhite */
+	text-decoration-line: underline;
+	text-decoration-color: #ff9e3b; /* roninYellow */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-tag,
+.theme-dark:not(.kanagawa-dragon) .token.tag {
+	color: #7e9cd8; /* crystalBlue */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-atom {
+	color: #ffa066; /* surimiOrange */
+}
+
+.theme-dark:not(.kanagawa-dragon) .cm-type,
+.theme-dark:not(.kanagawa-dragon) .token.class-name,
+.theme-dark:not(.kanagawa-dragon) .token.namespace {
+	color: #7aa89f; /* waveAqua2 */
+}
+
+.theme-dark:not(.kanagawa-dragon) .token.namespace {
+	opacity: 1;
+}
+
+.theme-dark:not(.kanagawa-dragon) .token.inserted {
+	color: #76946a; /* autumnGreen */
+}
+
+.theme-dark:not(.kanagawa-dragon) .token.deleted {
+	color: #c34043; /* autumnRed */
+}
+
+/* stylelint-enable no-descending-specificity */
