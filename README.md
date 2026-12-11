@@ -24,5 +24,3 @@ npm run lint
 ## Screenshot
 
 ![Kanagawa Nvim for Obsidian](./screenshots/readme.png)
-
-The community listing image is `screenshots/screenshot.png` at 512×288.

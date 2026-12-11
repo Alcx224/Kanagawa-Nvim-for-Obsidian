@@ -288,15 +288,23 @@ svg * {
 	--nav-indentation-guide-color: #a09cac;
 	--search-result-background: #b5cbd2; /* lotusBlue2 */
 
-	/* Vivid syntax colors sit on the larger headings. The # marks stay the function color. */
-	--heading-formatting: #4d699b; /* lotusBlue4, function */
-	--h1-color: #b35b79; /* lotusPink, number */
-	--h2-color: #cc6d00; /* lotusOrange, constant */
-	--h3-color: #77713f; /* lotusYellow, identifier */
-	--h4-color: #6f894e; /* lotusGreen, string */
-	--h5-color: #624c83; /* lotusViolet4, keyword */
-	--h6-color: #4d699b; /* lotusBlue4, function */
-	--code-background: #e7dba0; /* lotusWhite4 */
+	/* Headings are lotusYellow3, including the # marks. */
+	--heading-formatting: #de9800; /* lotusYellow3 */
+	--h1-color: #de9800;
+	--h2-color: #de9800;
+	--h3-color: #de9800;
+	--h4-color: #de9800;
+	--h5-color: #de9800;
+	--h6-color: #de9800;
+	--h1-weight: 700;
+	--h2-weight: 700;
+	--h3-weight: 700;
+	--h4-weight: 700;
+	--h5-weight: 700;
+	--h6-weight: 700;
+	--bold-color: #c84053; /* lotusRed */
+	--italic-color: #6f894e; /* lotusGreen */
+	--code-background: #dcd5ac80; /* lotusWhite1 at 50% */
 	--code-normal: #545464; /* lotusInk1 */
 	--code-comment: #8a8980; /* lotusGray3 */
 	--code-keyword: #624c83; /* lotusViolet4 */
@@ -308,27 +316,38 @@ svg * {
 	--code-value: #b35b79; /* lotusPink */
 	--code-property: #77713f; /* lotusYellow */
 	--code-important: #836f4a; /* lotusYellow2, regex */
-	--link-color: #6693bf; /* lotusTeal2 */
-	--link-color-hover: #6693bf;
-	--link-external-color: #6693bf;
-	--link-external-color-hover: #6693bf;
-	--link-unresolved-color: #6693bf;
+	--link-color: #4d699b; /* lotusBlue4 */
+	--link-color-hover: #4d699b;
+	--link-external-color: #4d699b;
+	--link-external-color-hover: #4d699b;
+	--link-unresolved-color: #4d699b;
 	--link-decoration: underline;
 	--link-external-decoration: underline;
-	--blockquote-color: #5d57a3; /* lotusBlue5 */
-	--blockquote-border-color: #5d57a3;
+	--blockquote-color: #716e61; /* lotusGray2 */
+	--blockquote-font-style: italic;
+	--blockquote-border-color: #8a8980; /* lotusGray3 */
+	--list-marker-color: #6693bf; /* lotusTeal2 */
+	--list-marker-color-hover: #6693bf;
+	--list-marker-color-collapsed: #6693bf;
+	--hr-color: #d7474b; /* lotusRed2 */
 	--tag-color: #624c83; /* lotusViolet4 */
 	--tag-color-hover: #624c83;
 	--tag-background: #c9cbd1; /* lotusViolet3 */
 	--tag-background-hover: #9fb5c9; /* lotusBlue3 */
 	--tag-border-color: #c9cbd1;
 	--tag-border-color-hover: #9fb5c9;
-	--text-highlight-bg: #f9d791; /* lotusYellow4 */
+	--text-highlight-bg: #f9d79173; /* lotusYellow4 at 45% */
+	--table-border-color: #d5cea3; /* lotusWhite0 */
+	--table-border-width: 1px;
+	--table-background: #dcd5ac66; /* lotusWhite1 at 40% */
+	--table-header-background: #dcd5ac; /* lotusWhite1 */
+	--table-header-color: #de9800; /* lotusYellow3 */
+	--table-row-alt-background: #dcd5ac80; /* lotusWhite1 at 50% */
 }
 
 .theme-light .cm-inline-code,
 .theme-light .markdown-rendered :not(pre) > code {
-	color: #6f894e; /* lotusGreen */
+	color: #545464; /* lotusInk1 */
 }
 
 /* @settings
