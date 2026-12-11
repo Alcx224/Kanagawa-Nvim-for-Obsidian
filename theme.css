@@ -811,3 +811,154 @@ settings:
 }
 
 /* stylelint-enable no-descending-specificity */
+
+/* Dragon selectors. These have no Obsidian variable. */
+/* stylelint-disable no-descending-specificity -- .theme-light and Wave never match a Dragon element. */
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered :not(pre) > code {
+	background-color: #28272780; /* dragonBlack4 at 50% */
+	border-color: #625e5a80; /* dragonBlack6 at 50% */
+	border-style: solid;
+	border-width: 1px;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian span.cm-inline-code {
+	color: #c8c093; /* oldWhite */
+	background-color: #28272780; /* dragonBlack4 at 50% */
+	border-color: #625e5a80; /* dragonBlack6 at 50% */
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian .cm-inline-code:not(.cm-formatting) {
+	border-width: 1px;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian .cm-inline-code.cm-formatting {
+	border-width: 1px 0 1px 1px;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian span.cm-inline-code span.cm-inline-code:not(.cm-formatting, .cm-hmd-indented-code) {
+	background-color: #28272780; /* dragonBlack4 at 50% */
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian .cm-inline-code:not(.cm-formatting) + .cm-formatting.cm-inline-code {
+	border-width: 1px 1px 1px 0;
+}
+
+/* stylelint-disable selector-class-pattern -- Obsidian HyperMD class names */
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered pre,
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-bg,
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-begin-bg,
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-end-bg {
+	border-color: #282727; /* dragonBlack4 */
+	border-style: solid;
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered pre {
+	border-width: 1px;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-bg {
+	border-width: 0 1px;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-begin-bg {
+	border-width: 1px 1px 0;
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian div.HyperMD-codeblock-end-bg {
+	border-width: 0 1px 1px;
+}
+
+.theme-dark.kanagawa-dragon .HyperMD-list-line-2 .cm-formatting-list {
+	color: #ff9e3b; /* roninYellow */
+}
+
+.theme-dark.kanagawa-dragon .HyperMD-list-line-3 .cm-formatting-list {
+	color: #98bb6c; /* springGreen */
+}
+
+.theme-dark.kanagawa-dragon .HyperMD-list-line-2 .list-bullet::after {
+	background-color: #ff9e3b; /* roninYellow */
+	color: #ff9e3b;
+}
+
+.theme-dark.kanagawa-dragon .HyperMD-list-line-3 .list-bullet::after {
+	background-color: #98bb6c; /* springGreen */
+	color: #98bb6c;
+}
+
+/* stylelint-enable selector-class-pattern */
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li > ol > li::marker {
+	color: #ff9e3b; /* roninYellow */
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li li > ol > li::marker {
+	color: #98bb6c; /* springGreen */
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li li li > ol > li::marker {
+	color: #949fb5; /* dragonTeal */
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li li > .list-bullet::after {
+	background-color: #ff9e3b; /* roninYellow */
+	color: #ff9e3b;
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li li li > .list-bullet::after {
+	background-color: #98bb6c; /* springGreen */
+	color: #98bb6c;
+}
+
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered li li li li > .list-bullet::after {
+	background-color: #949fb5; /* dragonTeal */
+	color: #949fb5;
+}
+
+.theme-dark.kanagawa-dragon .cm-comment,
+.theme-dark.kanagawa-dragon .token.comment {
+	font-style: italic;
+}
+
+.theme-dark.kanagawa-dragon .cm-builtin,
+.theme-dark.kanagawa-dragon .token.builtin {
+	color: #949fb5; /* dragonTeal */
+}
+
+.theme-dark.kanagawa-dragon .cm-s-obsidian span.cm-highlight:not(.cm-formatting-highlight),
+.theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered mark {
+	color: #c5c9c5; /* dragonWhite */
+	text-decoration-line: underline;
+	text-decoration-color: #ff9e3b; /* roninYellow */
+}
+
+.theme-dark.kanagawa-dragon .cm-tag,
+.theme-dark.kanagawa-dragon .token.tag {
+	color: #8ba4b0; /* dragonBlue2 */
+}
+
+.theme-dark.kanagawa-dragon .cm-atom {
+	color: #b6927b; /* dragonOrange */
+}
+
+.theme-dark.kanagawa-dragon .cm-type,
+.theme-dark.kanagawa-dragon .token.class-name,
+.theme-dark.kanagawa-dragon .token.namespace {
+	color: #8ea4a2; /* dragonAqua */
+}
+
+.theme-dark.kanagawa-dragon .token.namespace {
+	opacity: 1;
+}
+
+.theme-dark.kanagawa-dragon .token.inserted {
+	color: #76946a; /* autumnGreen */
+}
+
+.theme-dark.kanagawa-dragon .token.deleted {
+	color: #c34043; /* autumnRed */
+}
+
+/* stylelint-enable no-descending-specificity */
