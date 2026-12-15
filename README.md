@@ -4,6 +4,8 @@
 Shout-out to [rebelot](https://github.com/rebelot) for the original Neovim theme.
 Shout-out to [Takuya (craftzdog)](https://github.com/craftzdog) for the inspiration from his [Kanagawa theme for Inkdrop](https://github.com/inkdropapp/kanagawa-wave-syntax).
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/alcx224)
+
 Enable it under **Settings → Appearance → Themes**. The theme is named Kanagawa Nvim for Obsidian.
 
 ## Variants
