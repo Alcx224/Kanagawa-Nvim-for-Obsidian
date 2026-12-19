@@ -1,6 +1,6 @@
 {
     "name": "kanagawa-nvim-for-obsidian",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "scripts": {
         "version": "node version-bump.mjs && git add manifest.json versions.json",
         "lint": "stylelint \"**/*.css\""
