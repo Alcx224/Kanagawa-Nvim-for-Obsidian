@@ -13,7 +13,9 @@
 
 /* Chrome */
 
-body {
+/* Square corners. Without this class, corners and icons use Obsidian's defaults. */
+
+body.kanagawa-square-corners {
 	--radius-s: 0px;
 	--radius-m: 0px;
 	--radius-l: 0px;
@@ -25,11 +27,12 @@ body {
 	--slider-thumb-radius: 0px;
 }
 
-.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+.kanagawa-square-corners .workspace-tab-header.is-active::before,
+.kanagawa-square-corners .workspace-tab-header.is-active::after {
 	display: none;
 }
 
-svg * {
+.kanagawa-square-corners svg * {
 	stroke-linecap: square;
 	stroke-linejoin: miter;
 	rx: 0;
@@ -383,6 +386,12 @@ settings:
             -
                 label: Single color
                 value: kanagawa-headings-single
+    -
+        id: kanagawa-square-corners
+        title: Square corners
+        description: Set every corner radius to 0px, like kanagawa.nvim. Off uses Obsidian's default corners.
+        type: class-toggle
+        default: false
 */
 
 /* Single heading color. Without this class, every level keeps its own color. */
