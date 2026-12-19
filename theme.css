@@ -712,8 +712,7 @@ body:not(.kanagawa-headings-single) .HyperMD-header-6 {
 .theme-light .cm-s-obsidian span.cm-highlight:not(.cm-formatting-highlight),
 .theme-light .markdown-preview-view .markdown-rendered mark {
 	color: #43436c; /* lotusInk2 */
-	text-decoration-line: underline;
-	text-decoration-color: #de9800; /* lotusYellow3 */
+	text-decoration: underline #de9800; /* lotusYellow3 */
 }
 
 .theme-light .cm-tag,
@@ -861,8 +860,7 @@ body:not(.kanagawa-headings-single) .HyperMD-header-6 {
 .theme-dark:not(.kanagawa-dragon) .cm-s-obsidian span.cm-highlight:not(.cm-formatting-highlight),
 .theme-dark:not(.kanagawa-dragon) .markdown-preview-view .markdown-rendered mark {
 	color: #dcd7ba; /* fujiWhite */
-	text-decoration-line: underline;
-	text-decoration-color: #ff9e3b; /* roninYellow */
+	text-decoration: underline #ff9e3b; /* roninYellow */
 }
 
 .theme-dark:not(.kanagawa-dragon) .cm-tag,
@@ -1012,8 +1010,7 @@ body:not(.kanagawa-headings-single) .HyperMD-header-6 {
 .theme-dark.kanagawa-dragon .cm-s-obsidian span.cm-highlight:not(.cm-formatting-highlight),
 .theme-dark.kanagawa-dragon .markdown-preview-view .markdown-rendered mark {
 	color: #c5c9c5; /* dragonWhite */
-	text-decoration-line: underline;
-	text-decoration-color: #ff9e3b; /* roninYellow */
+	text-decoration: underline #ff9e3b; /* roninYellow */
 }
 
 .theme-dark.kanagawa-dragon .cm-tag,
